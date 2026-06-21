@@ -1,0 +1,5 @@
+1. Cerrar sesiones que permanezcan inactivas por mucho tiempo.
+2. Verificar la identidad de los usuarios antes de otorgar acceso.
+3. Cifrar la información sensible almacenada en la plataforma.
+4. Capacitar a los usuarios sobre riesgos de seguridad digital.
+5. Implementar mecanismos para detectar intentos de acceso no autorizados.
